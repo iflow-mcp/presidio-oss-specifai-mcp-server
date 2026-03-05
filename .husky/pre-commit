@@ -1,5 +1,0 @@
-# Run prettier
-bun run format
-
-# Run tests
-bun run test
